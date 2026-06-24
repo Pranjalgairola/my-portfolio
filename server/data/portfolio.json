@@ -1,0 +1,89 @@
+{
+  "profile": {
+    "name": "Pranjal Gairola",
+    "title": "3rd Year CSE Student",
+    "tagline": "Passionate about web development, AI, and building impactful solutions",
+    "email": "pranjalgairola3@gmail.com",
+    "phone": null,
+    "location": "Delhi, India",
+    "college": "Dronacharya Group of Institutions, AKTU",
+    "github": "https://github.com/Pranjalgairola",
+    "linkedin": "https://www.linkedin.com/in/pranjal-gairola-77804b2b1/",
+    "summary": "I am a 3rd year Computer Science Engineering student with a passion for web development and programming. My technical skills include Python, C++, and web technologies such as HTML and CSS. I have a foundational understanding of data structures and algorithms and an enthusiasm for learning AI tools and frameworks like React. I take pride in my achievements in hackathons and am dedicated to further developing my skills."
+  },
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["Python", "C++", "SQL"]
+    },
+    {
+      "category": "Web Technologies",
+      "items": ["HTML", "CSS"]
+    },
+    {
+      "category": "Libraries & Frameworks",
+      "items": ["Pandas", "NumPy"]
+    },
+    {
+      "category": "Tools & Technologies",
+      "items": ["Git", "Jupyter Notebook", "VS Code", "Node.js"]
+    },
+    {
+      "category": "Currently Learning",
+      "items": ["React", "AI Tools"]
+    },
+    {
+      "category": "Concepts",
+      "items": ["Data Structures & Algorithms", "Object-Oriented Programming", "DBMS"]
+    }
+  ],
+  "experience": [],
+  "achievements": [
+    {
+      "title": "2nd Place — College Hackathon",
+      "description": "Secured 2nd place for developing a Face Recognition-based Security Camera system.",
+      "period": "2024"
+    },
+    {
+      "title": "Semifinals — E-Yantra Hackathon",
+      "description": "Reached semifinals with \"MindCure AI\", a project focused on mental health support.",
+      "period": "2024"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Dronacharya Group of Institutions, AKTU",
+      "degree": "Bachelor of Technology in Computer Science & Engineering",
+      "period": "2023 – 2027",
+      "details": "CGPA: 6.5 | 3rd Year"
+    },
+    {
+      "institution": "Kendriya Vidyalaya Pushp Vihar, CBSE",
+      "degree": "Class 12th",
+      "period": "2021 – 2022",
+      "details": "CGPA: 8.1"
+    },
+    {
+      "institution": "Kendriya Vidyalaya Pushp Vihar, CBSE",
+      "degree": "Class 10th",
+      "period": "2019 – 2020",
+      "details": "CGPA: 7.1"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Spam/Ham Message Classifier",
+      "description": "Built a machine learning classifier to detect spam vs. legitimate messages using NLP techniques and Scikit-learn.",
+      "tech": ["Python", "Scikit-learn", "NumPy", "NLP"],
+      "github": "https://github.com/Pranjalgairola",
+      "live": null
+    },
+    {
+      "title": "MindCure AI",
+      "description": "A mental health support platform that gamifies activities to help users release stress and improve well-being.",
+      "tech": ["Python", "AI", "Web Technologies"],
+      "github": "https://github.com/Pranjalgairola",
+      "live": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+.app {
+  min-height: 100vh;
+}
+
+.error-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  gap: 0.5rem;
+}
+
+.error-text {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.error-sub {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
