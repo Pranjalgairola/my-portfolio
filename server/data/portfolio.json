@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Pranjal Gairola",
-    "title": "3rd Year CSE Student",
+    "title": "4th Year CSE Student",
     "tagline": "Passionate about web development, AI, and building impactful solutions",
     "email": "pranjalgairola3@gmail.com",
     "phone": null,
@@ -9,7 +9,7 @@
     "college": "Dronacharya Group of Institutions, AKTU",
     "github": "https://github.com/Pranjalgairola",
     "linkedin": "https://www.linkedin.com/in/pranjal-gairola-77804b2b1/",
-    "summary": "I am a 3rd year Computer Science Engineering student with a passion for web development and programming. My technical skills include Python, C++, and web technologies such as HTML and CSS. I have a foundational understanding of data structures and algorithms and an enthusiasm for learning AI tools and frameworks like React. I take pride in my achievements in hackathons and am dedicated to further developing my skills."
+    "summary": "I am a 4th year Computer Science Engineering student with a passion for web development and programming. My technical skills include Python, C++, and web technologies such as HTML and CSS. I have a foundational understanding of data structures and algorithms and an enthusiasm for learning AI tools and frameworks like React. I take pride in my achievements in hackathons and am dedicated to further developing my skills."
   },
   "skills": [
     {
@@ -40,8 +40,8 @@
   "experience": [],
   "achievements": [
     {
-      "title": "2nd Place — College Hackathon",
-      "description": "Secured 2nd place for developing a Face Recognition-based Security Camera system.",
+      "title": "3rd Place — College Hackathon",
+      "description": "Secured 3rd place for developing a Face Recognition-based Security Camera system.",
       "period": "2024"
     },
     {
