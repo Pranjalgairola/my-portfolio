@@ -1,12 +1,56 @@
+import { useState, useEffect } from "react";
 import "./Hero.css";
 
 export default function Hero({ profile }) {
+  const titles = [
+    profile.title,
+    "Web Developer",
+    "AI Enthusiast",
+    "Problem Solver",
+  ];
+
+  const [displayText, setDisplayText] = useState("");
+  const [titleIndex, setTitleIndex] = useState(0);
+  const [charIndex, setCharIndex] = useState(0);
+  const [deleting, setDeleting] = useState(false);
+
+  useEffect(() => {
+    const current = titles[titleIndex];
+    let timeout;
+
+    if (!deleting && charIndex < current.length) {
+      // typing
+      timeout = setTimeout(() => {
+        setDisplayText(current.slice(0, charIndex + 1));
+        setCharIndex((prev) => prev + 1);
+      }, 80);
+    } else if (!deleting && charIndex === current.length) {
+      // pause before deleting
+      timeout = setTimeout(() => setDeleting(true), 1500);
+    } else if (deleting && charIndex > 0) {
+      // deleting
+      timeout = setTimeout(() => {
+        setDisplayText(current.slice(0, charIndex - 1));
+        setCharIndex((prev) => prev - 1);
+      }, 40);
+    } else if (deleting && charIndex === 0) {
+      // move to next title
+      setDeleting(false);
+      setTitleIndex((prev) => (prev + 1) % titles.length);
+    }
+
+    return () => clearTimeout(timeout);
+  }, [charIndex, deleting, titleIndex]);
+
   return (
     <section className="hero" id="home">
       <div className="hero-inner">
         <p className="hero-greeting">Hello, I'm</p>
         <h1 className="hero-name">{profile.name}</h1>
-        <p className="hero-title">{profile.title}</p>
+        <p className="hero-title">
+          {displayText}
+          <span className="cursor">|</span>
+        </p>
         {profile.college && (
           <p className="hero-college">{profile.college}</p>
         )}
